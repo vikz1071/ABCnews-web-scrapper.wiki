@@ -4,11 +4,12 @@ ABCnews-web-scrapper is a code that inputs an url of a ABC news article and it s
 
 - article_title
 - author name
-- article_content (structured in paragraphs)
+- article_overview
 
-This is how I approached this
+This is how I approached this project
 -> Create an object ABCnews
 -> Input an url from the user
--> get_html(url)
--> store Article title, article date, article content in a structured format 
--> Display Article title, article date, article content
+-> get_html
+-> get_title 
+-> get_overview
+-> get_author_name
